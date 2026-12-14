@@ -35,7 +35,7 @@ My experience includes developing a multilingual voice-AI pipeline using FastAPI
 ```yaml
 engineer: Sridhar Somisetti
 education: B.Tech — Computer Science and Engineering, VIT-AP
-cgpa: 9.02/10
+cgpa: 8.09/10
 primary_language: Python
 focus:
   - Artificial Intelligence and Machine Learning
