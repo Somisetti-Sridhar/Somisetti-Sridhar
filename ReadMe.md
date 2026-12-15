@@ -208,5 +208,3 @@ focus:
 ---
 
 <p align="center"><code>BUILD WITH PURPOSE · ENGINEER FOR IMPACT</code></p>
-
-<p align="center"><sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=somisetti-sridhar">GitSkins</a></sub></p>
