@@ -1,7 +1,7 @@
 <p align="center">
 <a href="https://github.com/Somisetti-Sridhar"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=somisetti-sridhar&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143435116%3Fu%3D896fa9c6fe86b26a9e6681d1420ee610e1d30184%26v%3D4&amp;mode=dark">
-  <img src="https://www.gitskins.com/api/section/skin-hero?username=somisetti-sridhar&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143435116%3Fu%3D896fa9c6fe86b26a9e6681d1420ee610e1d30184%26v%3D4&amp;mode=light" alt="Sridhar Somisetti — Architectural Blueprint CAD" width="100%">
+  <img src="https://www.gitskins.com/api/section/skin-hero?username=somisetti-sridhar&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143435116%3Fu%3D896fa9c6fe86b26a9e6681d1420ee610e1d30184%26v%3D4&amp;mode=dark" alt="Sridhar Somisetti — Architectural Blueprint CAD" width="100%">
 </picture></a>
 </p>
 
