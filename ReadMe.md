@@ -197,7 +197,7 @@ focus:
 - Building reliable, production-oriented AI applications and agentic workflows.
 - Exploring NLP, multilingual AI and efficient model inference.
 - Strengthening data structures, algorithms and system design.
-- Developing reproducible, containerized ML services.
+- Developing reproducible, scalable, containerized ML services.
 
 ## 10 / CONNECT
 
