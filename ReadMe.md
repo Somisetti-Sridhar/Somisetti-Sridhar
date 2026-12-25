@@ -30,7 +30,7 @@
 
 I am Sridhar Somisetti, a Computer Science and Engineering graduate from VIT-AP University, focused on Artificial Intelligence and Data Science. I enjoy building intelligent systems that connect machine learning research with practical software engineering.
 
-My experience includes developing a multilingual voice-AI pipeline using FastAPI and AWS at TensorGo, along with independent projects in NLP, predictive modelling, graph analytics and backend development.
+My experience includes developing a multilingual voice-AI pipeline using FastAPI and AWS at TensorGo, along with independent projects in NLP, predictive modelling, and backend development.
 
 ```yaml
 engineer: Sridhar Somisetti
