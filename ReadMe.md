@@ -149,7 +149,7 @@ focus:
 - IBM Data Science
 - IBM Deep Learning
 - Meta Back-End Developer
-- Artificial Intelligence using Google TensorFlow
+- Microsoft Power BI Data Analyst Associate
 
 ---
 
@@ -194,7 +194,7 @@ focus:
 
 ## 09 / CURRENT FOCUS
 
-- Building reliable, production-oriented AI applications and agentic workflows.
+- Building reliable, production-oriented AI applications and Agentic workflows.
 - Exploring NLP, multilingual AI and efficient model inference.
 - Strengthening data structures, algorithms and system design.
 - Developing reproducible, scalable, containerized ML services.
