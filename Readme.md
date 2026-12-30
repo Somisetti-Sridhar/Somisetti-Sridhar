@@ -96,8 +96,8 @@ focus:
 | :--- | :--- |
 | Machine Learning | Classification, regression, clustering, feature engineering, evaluation |
 | Deep Learning | Neural networks, CNNs, RNNs, LSTMs, transformers |
-| NLP & Generative AI | Sentiment analysis, named entity recognition, LLM applications, voice AI |
-| Software Engineering | Data structures, algorithms, REST APIs, backend systems |
+| NLP & Generative AI | Sentiment Analysis, Named Entity Recognition, LLM applications, Voice AI |
+| Software Engineering | Data structures, Algorithms, REST APIs, Backend systems |
 | Data Engineering | Data preprocessing, SQL, graph analytics, data pipelines |
 | Cloud & Deployment | AWS, Docker, containerized applications, model serving |
 
