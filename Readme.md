@@ -195,7 +195,7 @@ focus:
 ## 09 / CURRENT FOCUS
 
 - Building reliable, production-oriented AI applications and Agentic workflows.
-- Exploring NLP, multilingual AI and efficient model inference.
+- Exploring NLP, multilingual AI and efficient model deployment.
 - Strengthening data structures, algorithms and system design.
 - Developing reproducible, scalable, containerized ML services.
 
